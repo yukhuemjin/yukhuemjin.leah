@@ -1,0 +1,58 @@
+
+
+body {
+    overflow-y: auto; /* Prevents scrolling */
+    font-size: 17px;
+    color: rgb(0, 0, 0); /* Sets text color*/
+    background-color: rgb(134, 205, 201); /* Sets background color */
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+h1, h2 {
+    font-weight: normal; /* h1 elements are automatically bold, so we undo that here */
+    text-align: center;
+}
+
+h1 {
+    padding-top: 30px;
+}
+
+h2 {
+    font-size: 20px;
+    font-style: italic;
+    padding-bottom: 100px;
+}
+
+p {
+    text-align: center;
+}
+
+img, video {
+    display: block;
+    margin: 40px auto;
+}
+
+img {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+video {
+    width: 600px; 
+    height: auto;  
+    margin-bottom: 40px;
+}
+
+
+#lastParagraph {
+    position: fixed;
+    bottom: 30px;
+    text-align: center;
+    left: 50%;                  /* Move to the middle of the screen */
+    transform: translateX(-50%); /* Center it horizontally */
+}
+
+
+
+
